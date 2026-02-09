@@ -1,0 +1,12 @@
+langchain==0.3.7
+langchain-community==0.3.0
+langchain-core==0.3.15
+langchain-google-genai
+langchain-qdrant
+fastapi
+uvicorn
+python-dotenv
+qdrant-client
+pypdf
+langchainhub
+tiktoken

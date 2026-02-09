@@ -6,7 +6,7 @@ This project is a Python-based implementation of the "Voice RAG Chatbot with Ele
 
 - Python 3.9+
 - API Keys for:
-    - Google Gemini (`AIzaSyAmfbjY55krfYc5s0sJtPgreebKGAj9EbI`)
+    - Google Gemini (`Gemeni_API_KEY`)
     - Qdrant (`QDRANT_URL`, `QDRANT_API_KEY`)
     - ElevenLabs (for the widget/voice part)
 
